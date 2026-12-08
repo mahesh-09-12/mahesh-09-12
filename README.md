@@ -1,39 +1,59 @@
-# 💫 About Me:
-![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&duration=4000&color=00ffff&center=false&vCenter=true&width=500&lines=Hi%2C+I'm+Mahesh;Full+Stack+Developer;OSS+Contributor)
+<div align="center">
+  <h1>Hi, I'm Mahesh Gali 👋</h1>
+  <p>
+    <strong>AI &amp; Full-Stack Software Engineer · Open-Source Contributor</strong>
+  </p>
 
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mahesh_0912) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maheshgali-cse) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:m8143177@gmail.com) 
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-
-
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats-8lew.vercel.app/api?username=mahesh-09-12&show_icons=true&&bg_color=000000&color=00ffff&hide_border=true&include_all_commits=true&count_private=true&cache_seconds=86400" />
-</p>
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+  <p>
+    <a href="https://linkedin.com/in/maheshgali-cse">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:m8143177@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://instagram.com/mahesh_0912">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    </a>
+  </p>
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mahesh-09-12&icon=6&color=9)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🧑‍💻 About Me
 
-<!--
-**mahesh-09-12/mahesh-09-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- ☸️ **Open-Source Contributor** at [**CNCF Headlamp**](https://github.com/kubernetes-sigs/headlamp) (`React`, `TypeScript`, `Go`) & [**Sugar Labs**](https://github.com/sugarlabs/musicblocks)
+- 🤖 **Building Applied AI & Full-Stack Systems** with `Python`, `TypeScript`, `Next.js`, and `Node.js`
+- 🧪 **Quality-First Engineering** — focused on concurrency safety, regression testing (`Vitest`, `RTL`), and clean UX
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌟 Open Source & Featured Projects
+
+#### 🔓 Open Source Contributions
+- ☸️ [**kubernetes-sigs/headlamp**](https://github.com/search?q=is%3Apr+author%3Amahesh-09-12+org%3Akubernetes-sigs&type=pullrequests) — *CNCF Kubernetes Web UI*  
+  Contributed frontend fixes & regression tests (`EditorDialog`, `PodDisruptionBudget`, `Dialog`, `RestartButton`) and backend **Go** plugin watcher lifecycle improvements.
+- 🎵 [**sugarlabs/musicblocks**](https://github.com/search?q=is%3Apr+author%3Amahesh-09-12+org%3Asugarlabs&type=pullrequests) — *Educational Visual Programming & Music Tool*  
+  Fixed concurrency/state bugs and added interactive UI features across animation, audio, and canvas modules.
+
+#### 🛠️ Selected Projects
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 🤖 [**incident-ai**](https://github.com/mahesh-09-12/incident-ai) | AI-assisted incident analysis tooling | `Python` |
+| 🌱 [**agrishield**](https://github.com/mahesh-09-12/agrishield) | Crop evidence & insurance verification platform using GPS, weather data, and AI-assisted damage assessment | `TypeScript` |
+| 🤝 [**skill-connect**](https://github.com/mahesh-09-12/skill-connect) | Skill-sharing and collaboration platform | `TypeScript` |
+
+---
+
+### ⚡ Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,go,js,java,c,react,nextjs,vite,tailwind,nodejs,express,kubernetes,mongodb,mysql,firebase,git,github,vitest,postman&perline=10&theme=dark" alt="Tech Stack Icons" />
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats-8lew.vercel.app/api?username=mahesh-09-12&show_icons=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+</div>
