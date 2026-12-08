@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Mahesh Gali 👋</h1>
   <p>
-    <strong>AI &amp; Full-Stack Software Engineer · Open-Source Contributor</strong>
+    <strong>AI &amp; Software Engineer · Open-Source Contributor</strong>
   </p>
 
   <p>
